@@ -29,4 +29,11 @@ public class Config {
     // 2. Setter Injection - Optional Dependencies
     // 3. Field Injection - Not Recommended
 
+    // Gradle commands:
+    // 1. clean 
+    // 2. build
+    // 3. bootRun
+    // 4. bootJar / bootWar
+    // 5. test
+    // 6. bootBuildImage - OCI compliant container image
 }
